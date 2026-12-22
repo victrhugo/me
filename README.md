@@ -1,11 +1,22 @@
 # victrhugo.site
 
-Personal portfolio of Victor Hugo, Software Engineer.
+Personal portfolio of **Victor Hugo**, Backend Software Engineer — experience, selected engineering work and stack.
 
-Static site: a single `index.html` plus images in `img/`. No build step.
+🔗 **Live:** https://www.victrhugo.site/
 
-Run locally:
+## About
+
+Static site, intentionally simple: a single `index.html` plus images in `img/`. No framework, no build step — fast to load and trivial to deploy.
+
+Sections: professional experience, proof of work, current focus, GitHub contributions, stack and selected engineering projects.
+
+## Run locally
 
 ```bash
 python3 -m http.server 4321
+# open http://localhost:4321
 ```
+
+## Deploy
+
+Hosted on [Vercel](https://vercel.com), deployed from this repository.
